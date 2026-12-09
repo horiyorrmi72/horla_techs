@@ -48,7 +48,7 @@ export const MiniAboutUs = () => {
 					</ScrollReveal>
 					<Reveal delay={0.1}>
 						<p className='mt-10 max-w-2xl text-lg leading-relaxed text-ink-soft'>
-							HorlaTechs is a brand under HorlaTechs Digital Innovation. We
+							HorlaTechs is a brand under HorlaTechs Digital Solutions. We
 							work with founders, NGOs and growing businesses at home and
 							abroad, from first idea to the day-to-day running of the thing.
 						</p>
