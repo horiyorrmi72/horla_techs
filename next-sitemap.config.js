@@ -6,6 +6,8 @@ const config = {
   changefreq: "weekly",
   priority: 0.7,
   sitemapSize: 5000,
+  // Not pages: keep machine-readable files out of the sitemap.
+  exclude: ['/llms.txt'],
   robotsTxtOptions: {
     policies: [
       {

@@ -16,7 +16,7 @@ const pillars = [
 	},
 ];
 
-const stack = ['Next.js', 'React', 'Angular', 'Node.js', 'NestJS', 'Python', 'Django', 'Flask', 'Tailwind CSS', 'AI / LLMs'];
+const stack = ['Next.js', 'React', 'Angular', 'Node.js', 'NestJS', 'Python', 'Django', 'Flask', 'FastAPI', 'Java', 'Tailwind CSS', 'AI / LLMs'];
 
 export default function About() {
 	return (
