@@ -58,10 +58,13 @@ export const projects = [
 		title: 'Making it easier to give to a cause that matters',
 		category: 'Engineering',
 		year: 2025,
-		image: '/assets/women-safe-house.png',
-		size: [379, 632],
-		device: 'phone',
-		tone: 'oklch(0.92 0.025 280)',
+		image: '/assets/women-safe-house-desktop.png',
+		size: [2880, 1620],
+		device: 'browser',
+		// Portrait capture, used where the site is shown inside a phone frame (home hero).
+		phoneImage: '/assets/women-safe-house-mobile.png',
+		phoneSize: [1170, 2532],
+		tone: 'oklch(0.93 0.035 55)',
 		services: ['Website rebuild', 'Donations', 'Performance'],
 		description:
 			'We rebuilt a slow, legacy NGO website so supporters can learn about the mission, donate and get involved in a few taps.',
