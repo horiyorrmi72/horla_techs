@@ -14,6 +14,7 @@ const links = [
 	{ href: '/', label: 'Home', hint: 'Start here' },
 	{ href: '/services', label: 'Services', hint: 'What we build' },
 	{ href: '/portfolio', label: 'Work', hint: 'Projects we’re proud of' },
+	{ href: '/products', label: 'Products', hint: 'Software we build and run' },
 	{ href: '/about', label: 'About', hint: 'Who we are' },
 	{ href: '/contact', label: 'Contact', hint: 'Say hello' },
 ];

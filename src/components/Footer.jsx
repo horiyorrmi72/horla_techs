@@ -76,6 +76,7 @@ const Footer = () => {
 							['/', 'Home'],
 							['/services', 'Services'],
 							['/portfolio', 'Work'],
+							['/products', 'Products'],
 							['/about', 'About'],
 							['/contact', 'Contact'],
 						].map(([href, label]) => (

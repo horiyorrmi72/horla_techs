@@ -5,6 +5,7 @@ import LandingHero, { MiniAboutUs } from "@/components/LandingHero";
 import { MiniServices, Process } from "@/components/Services";
 import { Testimonials } from "@/components/Testimonials";
 import { StudioNote } from "@/components/StudioNote";
+import { ProductsTeaser } from "@/components/Products";
 
 export const metadata = {
   title: 'HorlaTechs | Innovative Software, AI & Digital Solutions',
@@ -53,6 +54,7 @@ export default function Home() {
       <MiniAboutUs />
       <MiniServices />
       <CreativitySection />
+      <ProductsTeaser />
       <Process />
       <GlobalClients />
       <Testimonials />
