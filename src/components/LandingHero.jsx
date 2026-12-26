@@ -163,8 +163,8 @@ const LandingHero = () => {
 						/>
 						<div className='absolute right-0 top-[18%] w-[30%] md:right-[2%] md:top-[14%] md:w-[24%]'>
 							<PhoneFrame
-								src={ngo.image}
-								size={ngo.size}
+								src={ngo.phoneImage ?? ngo.image}
+								size={ngo.phoneSize ?? ngo.size}
 								alt={`${ngo.client} - ${ngo.title}`}
 								priority
 								sizes='(max-width: 768px) 30vw, 20vw'
