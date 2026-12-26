@@ -1,5 +1,6 @@
 import { contact, faq, process, services } from '@/lib/site';
 import { projects } from '@/lib/projects';
+import { products } from '@/lib/products';
 
 /**
  * /llms.txt — a plain-Markdown summary of the site for AI assistants and LLM crawlers
@@ -29,6 +30,7 @@ function build() {
 		`- [Home](${SITE}/): Overview of the studio, services, selected work, process, testimonials and FAQ.`,
 		`- [Services](${SITE}/services): What we build and what each service includes.`,
 		`- [Work / Portfolio](${SITE}/portfolio): Case studies with the client, what we built and the results.`,
+		`- [Products](${SITE}/products): Software HorlaTechs builds and runs itself.`,
 		`- [About](${SITE}/about): Mission, vision, team, tools and how we work.`,
 		`- [Contact](${SITE}/contact): Start a project. A real person replies, usually within one business day.`,
 		'',
@@ -38,6 +40,13 @@ function build() {
 
 	for (const s of services) {
 		add(`- [${s.title}](${SITE}/services#${s.id}): ${s.desc} Includes: ${s.points.join('; ')}.`);
+	}
+
+	add('', '## Our products', '');
+	for (const p of products) {
+		add(
+			`- [${p.name}](${p.url}): ${p.tagline} ${p.description} Features: ${p.features.map((f) => `${f.title}: ${f.body}`).join(' ')} Set up for: ${p.industries.join(', ')}.`,
+		);
 	}
 
 	add('', '## How we work', '');
